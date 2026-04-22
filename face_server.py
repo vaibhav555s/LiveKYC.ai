@@ -7,6 +7,8 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 from deepface import DeepFace
 
+import utils.transport
+import utils.session
 # Configuration
 PORT = 5000
 HOST = '0.0.0.0'
